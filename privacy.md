@@ -8,4 +8,4 @@ Claude Navigator 是一款 Chrome 浏览器扩展程序。
 
 用户的侧边栏宽度偏好设置仅保存在浏览器本地存储（localStorage）中，不会上传至任何服务器。
 
-如有疑问，请联系：dongxu@reolink.com.cn
+如有疑问，请联系：972334151@qq.com
